@@ -14,6 +14,7 @@ document.addEventListener('DOMContentLoaded', function () {
 class IndexPage {
     
     constructor(){
+        //changing contents of html through script, instead of redirecting to another page.
         document.getElementsByTagName("main")[0].innerHTML =`
         <div id="boo">Choose one of categories</div>
         <br/>
@@ -60,6 +61,7 @@ class IndexPage {
         this.loadquesttemplate("quiz_notes.json");
     }
 
+    //originally external questions were on separate page, after merging two scripts files I decided not to combine two model classes, and left two separate classes.
     external(){
         document.getElementsByTagName("main")[0].innerHTML = this.quiz_template;
         type = "extern";
@@ -71,8 +73,6 @@ class IndexPage {
     }
 
     loadquesttemplate(quiz){
-        //change whats in <main> -> problem, need to set handler after changes in <main>
-        //or make separate page for each category and simply redirect to next page instead of changing html contents
         document.getElementsByTagName("main")[0].innerHTML = this.quiz_template;
         
         if (quiz === "quiz_notes.json"){
@@ -87,7 +87,6 @@ class IndexPage {
         let v = new View(p);
         
         p.setModelAndView(m, v);
-        //p.setTask();
     }
 }
 
@@ -103,10 +102,9 @@ class Model {
     
     async resolve_quiz_url(quiz) {
         try {
-            //await
-            const res = await fetch("quizzes/" + quiz); // ,{ cache: 'no-store' }, 
+            const res = await fetch("quizzes/" + quiz); // ,{ cache: 'no-store' }, no-store also frces service worker not to save anything
             // next line will only execute when above fetch is complete
-            const json = await res.json(); //resolve promise!
+            const json = await res.json();
             this.quiz_array = json;
             this.shuffle(this.quiz_array);
         } catch (e) {
@@ -118,10 +116,10 @@ class Model {
     getTask(nr) {
         this.curr_quiz = this.quiz_array[nr]; //sets objects variable
         this.return_quiz = structuredClone(this.curr_quiz); //without clone -> reference
-        console.log("return " + this.return_quiz.options);
+        //console.log("return " + this.return_quiz.options);
         this.shuffle(this.return_quiz.options);
-        console.log("current " + this.curr_quiz);
-        console.log("return " + this.return_quiz.options);
+        //console.log("current " + this.curr_quiz);
+        //console.log("return " + this.return_quiz.options);
         return this.return_quiz;  // Aufgabe + Lösungen
     }
 
@@ -154,19 +152,15 @@ class Model {
         }
     }
 }
-// \\\\\\\\\\\\\ Model 2 \\\ testing \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\
+// \\\\\\\\\\\\\ Model 2\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\
 
 class ModelExtern {
     
     constructor() {
-        //curl -X GET --user derton@test.com:12345 https://idefix.informatik.htw-dresden.de:8888/api/quizzes/59
-
         this.quiz_array = [];
         this.quiz_ids = [];
         this.curr_quiz_nr = 0;
         this.getQuestions();
-        //this.getArray();
-        
     }
 
     async getQuestions(){
