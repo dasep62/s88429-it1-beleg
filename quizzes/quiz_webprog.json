@@ -1,0 +1,37 @@
+[
+    {
+        "title": "HTTP-Request",
+        "text":"Which request method is used to submit a data to the server?",
+        "options": [ "POST", "GET", "SEND", "HEAD"]
+    },
+    {
+        "title": "HTML",
+        "text":"Which of following HTML tags is single",
+        "options": [ "br", "a", "p", "html"]
+    },
+    {
+        "title": "CSS",
+        "text":"How classes can be referenced in CSS?",
+        "options": [ ".class", "#class", "*class", ":class"]
+    },
+    {
+        "title": "PWA",
+        "text":"Which of the following options is required to make PWA installable?",
+        "options": [ "web app manifest", "service worker", "any script", "caching"]
+    },
+    {
+        "title": "PHP",
+        "text":"In PHP Variables are beginning with...",
+        "options": [ "$", "&", ":", "!"]
+    },
+    {
+        "title": "DNS",
+        "text":"How many there are root servers?",
+        "options": [ "13", "12", "11", "7"]
+    },
+    {
+        "title": "E-Mail",
+        "text":"What protocol is used to transfer E-Mails between servers",
+        "options": [ "SMTP", "telnet", "FTP", "IRC"]
+    }
+]

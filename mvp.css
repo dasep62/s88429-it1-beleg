@@ -1,0 +1,73 @@
+/*Formatierung für den body
+Hintergrundfarbe, Schriftfarbe und Schriftfamilie*/
+* {
+    font-family:cursive;
+    font-weight: bold;
+    font-size: x-large;
+}
+
+body {
+    background: url(bilder/stars1.gif) repeat;
+
+}
+
+header {
+    background: rgb(196, 196, 219);
+    text-align: center;
+}
+
+aside {
+    background:rgb(196, 196, 219);
+}
+
+nav {
+    background: rgb(196, 196, 219);
+}
+
+main {
+    background: rgb(196, 196, 219);
+}
+
+footer {
+    background: rgb(196, 196, 219);
+    text-align: center;
+}
+
+
+header, main, nav, aside, footer {
+    margin: 0.25em;
+    padding: 0.5em;
+    border: 1px solid rgb(81, 78, 255);
+    border-radius: 0.5em;
+    margin-inline: 10%;
+}
+
+p {
+    margin-block: 10px;
+}
+
+h1{
+    font-size: xx-large;
+    margin-block: 5px;
+}
+
+button {
+    border-radius: 2px;
+    border: 1px solid gray;
+    text-align: center;
+    padding-right: 10px;
+}
+
+.correct {
+    color: green;
+    background-color: lightgreen;
+    border-color: green;
+}
+
+.incorrect {
+    color: darkred;
+    background-color: lightcoral;
+    border-color: darkred;
+}
+
+

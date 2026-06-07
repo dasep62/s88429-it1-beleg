@@ -1,0 +1,20 @@
+{
+  "short_name": "Quiz",
+  "name": "Quiz Beleg",
+  "icons": [
+    {
+      "src": "bilder/icon128.png",
+      "sizes": "128x128",
+      "type": "image/png"
+    },
+    {
+      "src": "bilder/icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "start_url": "/~s88429/mvp.php",
+  "display": "standalone",
+  "theme_color": "white",
+  "background_color": "black"
+}

@@ -1,0 +1,47 @@
+[
+    {
+        "title": "Choose the correct Note",
+        "text":"X:1\nC|\n",
+        "options": ["C3", "D3", "F3", "E3"]
+    },
+    {
+        "title": "Choose the correct Note",
+        "text":"X:1\nD|\n",
+        "options": ["D3", "C3", "F3", "E3"]
+    },
+    {
+        "title": "Choose the correct Note",
+        "text":"X:1\n_D|\n",
+        "options": ["Eb3", "C3", "F3", "Db3"]
+    },
+    {
+        "title": "Choose the correct Note",
+        "text":"X:1\nE|\n",
+        "options": ["E3", "D3", "F3", "G3"]
+    },
+    {
+        "title": "Choose the correct Note",
+        "text":"X:1\nF|\n",
+        "options": ["F3", "D3", "G3", "E3"]
+    },
+    {
+        "title": "Choose the correct Note",
+        "text":"X:1\nG|\n",
+        "options": ["G3", "A3", "F3", "G#3"]
+    },
+    {
+        "title": "Choose the correct Note",
+        "text":"X:1\n^G|\n",
+        "options": ["G#3", "G3", "F#3", "A#3"]
+    },
+    {
+        "title": "Choose the correct Note",
+        "text":"X:1\nA|\n",
+        "options": ["A3", "G3", "F3", "E3"]
+    },
+    {
+        "title": "Choose the correct Note",
+        "text":"X:1\nB|\n",
+        "options": ["H3", "G3", "A3", "C4"]
+    }
+]

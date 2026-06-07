@@ -1,0 +1,47 @@
+[
+    {
+        "title": "Calculate:",
+        "text":"$\\sqrt{4*3^2}$",
+        "options": ["6", "4", "2", "8"]
+    },
+    {
+        "title": "Calculate:",
+        "text":"$2+2$",
+        "options": ["4", "3", "5", "2"]
+    },
+    {
+        "title": "Calculate:",
+        "text":"$6*8+5$",
+        "options": ["53", "55", "50", "47"]
+    },
+    {
+        "title": "Calculate:",
+        "text":"$3*2+7$",
+        "options": ["13", "15", "12", "11"]
+    },
+    {
+        "title": "Calculate:",
+        "text":"$57-42$",
+        "options": ["15", "14", "16", "5"]
+    },
+    {
+        "title": "Calculate:",
+        "text":"$100-5*8$",
+        "options": ["60", "55", "50", "65"]
+    },
+    {
+        "title": "Calculate:",
+        "text":"$4^2-3$",
+        "options": ["13", "5", "12", "11"]
+    },
+    {
+        "title": "Calculate:",
+        "text":"${8^2-6^2}\\over{2}$",
+        "options": ["14", "28", "16", "12"]
+    },
+    {
+        "title": "Calculate:",
+        "text":"$x-6=11\\newline x = ?$",
+        "options": ["17", "16", "18", "11"]
+    }
+]
